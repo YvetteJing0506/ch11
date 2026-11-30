@@ -1,11 +1,13 @@
 public class Hero {
 	
 	private String name;
-	private int hp, maxHp, power, heroCount;
+	private int hp, maxHp, power;
+	private static int heroCount;
 	
 	public Hero(String name, int maxHp, int power) {
 		this.name = name;
-		hp = maxHp;
+		this.hp = maxHp;
+		this.maxHp = maxHp;
 		this.power = power;
 		heroCount++;
 	}
