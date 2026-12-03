@@ -63,6 +63,32 @@ public class Robot {
 
     public String toString() {
         return name + " at (" + x + ", " + y + ") facing " + getHeading();
-    }
+    } 
+    
+    // client method
+    public static void moveTo(Robot r, int targetX, int targetY) {
+		if (targetX < r.x) {
+			r.heading = 3;
+			r.forward(Math.abs(r.x - targetX));
+		} else if (targetX > r.x) {
+			r.heading = 1;
+			r.forward(Math.abs(r.x - targetX));
+		} else {
+			if (targetY < r.y) {
+				r.heading = 2;
+				r.forward(Math.abs(r.y-targetY));
+			} else if (targetY > r.y) {
+				r.heading = 0;
+				r.forward(Math.abs(r.y-targetY));
+			} else { System.out.println("Robot is already at the the target coordinate."); }
+		} if (targetY < r.y) {
+				r.heading = 2;
+				r.forward(Math.abs(r.y-targetY));
+			} else if (targetY > r.y) {
+				r.heading = 0;
+				r.forward(Math.abs(r.y-targetY));
+			} else {r.y+=0;} 
+	}
+	
 }
 
