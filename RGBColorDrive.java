@@ -32,7 +32,7 @@ public class RGBColorDrive {
 		RGBColor teal = new RGBColor(14, 91, 102);
 		RGBColor amber = new RGBColor(155, 20, 88);
 		RGBColor paper = new RGBColor(242, 243, 241);
-		System.out.println(darkest(teal, amber, paper));
-		System.out.println(darkest(paper, amber, teal) == teal);
+		System.out.println(RGBColor.darkest(teal, amber, paper));
+		System.out.println(RGBColor.darkest(paper, amber, teal) == teal);
 	}
 }
