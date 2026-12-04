@@ -14,8 +14,8 @@ public class RobotDrive {
 		//B2c.
 		System.out.println("B2c.");
 		Robot b = new Robot("bot2", 1, 1);
-		b.moveTo(b, -4, 7);
-		b.moveTo(b, 0, 0);
+		Robot.moveTo(b, -4, 7);
+		Robot.moveTo(b, 0, 0);
 		Robot c = new Robot("bot3", 0, 0);
 		System.out.println("Is the robot at target spot? " + b.sameSpot(c));
 		System.out.println();
