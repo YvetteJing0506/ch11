@@ -71,16 +71,11 @@ public class RGBColor {
     
     //B3c.
     public static RGBColor darkest(RGBColor a, RGBColor b, RGBColor c) {
-		if (a.brightness()>b.brightness() && a.brightness()>c.brightness()) {
+		if (a.brightness()<=b.brightness() && a.brightness()<=c.brightness()) {
 			return a;
-		} else if (b.brightness()>a.brightness() && b.brightness()>c.brightness()) {
+		} else if (b.brightness()<=a.brightness() && b.brightness()<=c.brightness()) {
 			return b;
-		} else if (c.brightness()>a.brightness() && c.brightness()>c.brightness()) {
-			return c;
-		} else {
-			System.out.println("three colors have the same brightness, change values");
-			return a;
-		}
+		} else { return c; } 
 	}
 }
 
