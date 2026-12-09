@@ -1,12 +1,12 @@
 public class Temperature {
 	
-	static double celsius;
+	double celsius;
 	
 	public Temperature(double c) {
 		celsius = c;
 	}
 	public static Temperature fromFahrenheit(double f) {
-		celsius = (f-32)*5/9;
+		return new Temperature((f-32)*5/9);
 	}
 	public void warm(double amount) {
 		celsius+=amount;
@@ -20,8 +20,14 @@ public class Temperature {
 	public boolean isFreezing() {
 		return celsius<=0;
 	}
-	public boolean warmerThan(double other) {
+	public boolean warmerThan(Temperature other) {
 		return celsius>other.celsius;
+	}
+	public boolean equals(Temperature other) {
+		return celsius==other.celsius;
+	}
+	public String toString() {
+		return celsius + " C";
 	}
 	
 }
